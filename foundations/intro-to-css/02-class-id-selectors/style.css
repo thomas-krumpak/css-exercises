@@ -1,6 +1,6 @@
 /* Add CSS Styling */
 
-p {
+p.color {
     background-color: lightcoral;
     font-family: Verdana, Geneva, Tahoma, sans-serif
 }
@@ -10,7 +10,9 @@ p {
     font-size: 36px;
 }
 
-
+p.size {
+    font-size: 24px;
+}
 
 #number4 {
     background-color: lightgreen;
