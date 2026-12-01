@@ -3,5 +3,9 @@
 p {
     background-color: lightcoral;
     font-family: Verdana, Geneva, Tahoma, sans-serif
+}
 
+#number2 {
+    color: blue;
+    font-size: 36px;
 }
