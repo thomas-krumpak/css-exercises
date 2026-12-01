@@ -1,12 +1,12 @@
 /* Add CSS Styling */
 
 p.color {
-    background-color: lightcoral;
+    background-color: #f08080;
     font-family: Verdana, Geneva, Tahoma, sans-serif
 }
 
 #number2 {
-    color: blue;
+    color: #0000ff;
     font-size: 36px;
 }
 
@@ -15,7 +15,7 @@ p.size {
 }
 
 #number4 {
-    background-color: lightgreen;
+    background-color: #90ee90;
     font-size: 24px;
     font-weight: bold;
 }
