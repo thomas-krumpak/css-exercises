@@ -1,6 +1,7 @@
 /* Add CSS Styling */
 
-.text, .background {
+.text, 
+.background {
     font-size: 28px;
     font-family: Helvetia, Times New Roman, sans-serif;
 }
