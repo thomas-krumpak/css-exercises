@@ -1,1 +1,15 @@
 /* Add CSS Styling */
+
+.similarities {
+    font-size: 28px;
+    font-family: Helvetia, Times New Roman, sans-serif;
+}
+
+.text {
+    background-color: black;
+    color: white;
+}
+
+.background {
+    background-color: yellow;
+}
