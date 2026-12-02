@@ -1,6 +1,6 @@
 /* Add CSS Styling */
 
-.similarities {
+.text, .background {
     font-size: 28px;
     font-family: Helvetia, Times New Roman, sans-serif;
 }
